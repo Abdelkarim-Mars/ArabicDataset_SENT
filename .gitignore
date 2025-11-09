@@ -1,0 +1,128 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Kaggle
+/kaggle/
+outputs/
+*.csv
+*.json
+!requirements.txt
+
+# Audio Files
+*.wav
+*.mp3
+*.flac
+*.ogg
+audio/
+
+# Images and Plots
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+
+# Results and Logs
+results/
+logs/
+*.log
+final_report.txt
+
+# API Keys and Secrets
+.env
+.env.local
+secrets.json
+config.ini
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Data Files (large datasets)
+data/
+datasets/
+*.h5
+*.hdf5
+*.pickle
+*.pkl
+
+# Model Files (can be large)
+models/
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Cache
+.cache/
+*.cache
+cache/
+
+# Hugging Face
+.huggingface/
+
+# pytest
+.pytest_cache/
+
+# Coverage
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Ruff
+.ruff_cache/
